@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جزئیات محصول - خانه‌ما</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Icons Left -->
+                <div class="header-icons">
+                    <a href="cart.html" class="icon-item">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge">0</span>
+                    </a>
+                    <a href="wishlist.html" class="icon-item">
+                        <i class="fas fa-heart"></i>
+                        <span class="wishlist-badge">0</span>
+                    </a>
+                    <div class="icon-item user-menu">
+                        <i class="fas fa-user"></i>
+                        <span>ورود / ثبت نام</span>
+                        <i class="fas fa-chevron-down"></i>
+                        <div class="user-dropdown">
+                            <a href="login.html" class="dropdown-item">
+                                <i class="fas fa-sign-in-alt"></i>
+                                ورود به سیستم
+                            </a>
+                            <a href="register.html" class="dropdown-item">
+                                <i class="fas fa-user-plus"></i>
+                                ثبت نام
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-bar">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <input type="text" placeholder="جستجوی کالا : نام،گروه،کد،دستفارش...">
+                </div>
+
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="greenhouse-5050163.png" alt="لوگو خانه‌ما">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-bars"></i>
+                        دسته بندی‌ها
+                        <i class="fas fa-chevron-down dropdown-icon"></i>
+                    </a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-content">
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-image"></i>
+                                    تابلو دیواری
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#modern-art">تابلو تزئینی مدرن</a></li>
+                                    <li><a href="index.html#modern-art">تابلو دکوری مدرن و مینیمال</a></li>
+                                    <li><a href="index.html#modern-art">تابلو اتاق کودک و نوجوان</a></li>
+                                    <li><a href="index.html#modern-art">تابلو چند تکه و پانل</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-lightbulb"></i>
+                                    آباژور و لوستر
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#chandelier">لوستر فلزی مدرن</a></li>
+                                    <li><a href="index.html#chandelier">لوستر کلاسیک</a></li>
+                                    <li><a href="index.html#chandelier">آباژور رومیزی</a></li>
+                                    <li><a href="index.html#chandelier">چراغ دیواری</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-bed"></i>
+                                    اتاق خواب
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#bedroom">سرویس خواب کامل</a></li>
+                                    <li><a href="index.html#bedroom">تخت دو نفره</a></li>
+                                    <li><a href="index.html#bedroom">تخت یک نفره</a></li>
+                                    <li><a href="index.html#bedroom">کمد و دراور</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-star"></i>
+                                    لوازم دکوری فانتزی
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#special">ساعت دیواری</a></li>
+                                    <li><a href="index.html#special">مجسمه و تندیس</a></li>
+                                    <li><a href="index.html#special">گلدان و گل مصنوعی</a></li>
+                                    <li><a href="index.html#special">آینه دکوراتیو</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-chair"></i>
+                                    میز و صندلی
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#dining">میز ناهارخوری</a></li>
+                                    <li><a href="index.html#dining">صندلی ناهارخوری</a></li>
+                                    <li><a href="index.html#dining">میز تحریر</a></li>
+                                    <li><a href="index.html#dining">صندلی اداری</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-couch"></i>
+                                    سالن نشیمن
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#sofa-bed">مبل راحتی</a></li>
+                                    <li><a href="index.html#sofa-bed">مبل تختخواب‌شو</a></li>
+                                    <li><a href="index.html#special">میز جلو مبلی</a></li>
+                                    <li><a href="index.html#special">میز تلویزیون</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-home"></i>
+                                    ساختمان و حیاط
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#shoe-rack">جاکفشی</a></li>
+                                    <li><a href="index.html#bookshelf">کتابخانه</a></li>
+                                    <li><a href="index.html#special">آلاچیق و پرگولا</a></li>
+                                    <li><a href="index.html#special">مبلمان باغی</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-cut"></i>
+                                    پرده اتاق خواب و پذیرایی
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="index.html#special">پرده اتاق خواب</a></li>
+                                    <li><a href="index.html#special">پرده پذیرایی</a></li>
+                                    <li><a href="index.html#special">پرده آشپزخانه</a></li>
+                                    <li><a href="index.html#special">پرده حمام</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fas fa-user-circle"></i>
+                        حساب کاربری من
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-blog"></i>
+                        وبلاگ
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">
+                        <i class="fas fa-phone"></i>
+                        تماس با ما
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-section">
+        <div class="container">
+            <ul class="breadcrumb">
+                <li><a href="index.html">صفحه اصلی</a></li>
+                <li>/</li>
+                <li><a href="#">تابلو دیواری</a></li>
+                <li>/</li>
+                <li class="active">تابلو دکوراتیو مدرن</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Product Detail Section -->
+    <main class="product-detail-section">
+        <div class="container">
+            <div class="product-detail-wrapper">
+                <!-- Product Image -->
+                <div class="product-detail-image">
+                    <button class="wishlist-btn">
+                        <i class="far fa-heart"></i>
+                    </button>
+                    <img id="main-product-image" src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600&h=600&fit=crop" alt="محصول">
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-detail-info">
+                    <h1 class="product-detail-title" id="product-title">تابلو دیواری طرح ۵</h1>
+                    
+                    <div class="product-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <a href="#reviews" class="review-link">اولین نفر باشید که برای این کالا نظر می نویسید</a>
+                    </div>
+
+                    <div class="product-description">
+                        <p id="product-description">
+                            تابلو دیواری طرح ۵ از سری تابلوهای دیجیتالی ارت با هنر و تکنیک دیجیتالی خط نقاشی بر روی بوم نقیس با قاب چوبی از 
+                            جنس روس و صحافت ۵ ساله میر تابلوایی، خاص اصیل و زیبا قابل سفارش در ۷ سایز به صورت مستقیل. این اثر زیبا 
+                            دارای ۵ سال ضمانت کیفیتی ویژه می باشد.
+                        </p>
+                    </div>
+
+                    <!-- Size Selection -->
+                    <div class="product-options">
+                        <h3 class="options-title">ابعاد:</h3>
+                        <div class="size-options">
+                            <label class="size-option">
+                                <input type="radio" name="size" value="50x70" data-price="1338000">
+                                <span class="size-label">
+                                    <span class="size-text">50*70</span>
+                                    <span class="size-price">1,338,000+ تومان</span>
+                                </span>
+                            </label>
+                            <label class="size-option">
+                                <input type="radio" name="size" value="110x80" data-price="4460000">
+                                <span class="size-label">
+                                    <span class="size-text">110*80</span>
+                                    <span class="size-price">4,460,000+ تومان</span>
+                                </span>
+                            </label>
+                            <label class="size-option">
+                                <input type="radio" name="size" value="100x70" data-price="1338000" checked>
+                                <span class="size-label">
+                                    <span class="size-text">100*70</span>
+                                    <span class="size-price">1,338,000+ تومان</span>
+                                </span>
+                            </label>
+                            <label class="size-option">
+                                <input type="radio" name="size" value="125x90" data-price="8919000">
+                                <span class="size-label">
+                                    <span class="size-text">125*90</span>
+                                    <span class="size-price">8,919,000+ تومان</span>
+                                </span>
+                            </label>
+                            <label class="size-option">
+                                <input type="radio" name="size" value="140x100" data-price="13378000">
+                                <span class="size-label">
+                                    <span class="size-text">140*100</span>
+                                    <span class="size-price">13,378,000+ تومان</span>
+                                </span>
+                            </label>
+                            <label class="size-option">
+                                <input type="radio" name="size" value="150x110" data-price="20066000">
+                                <span class="size-label">
+                                    <span class="size-text">150*110</span>
+                                    <span class="size-price">20,066,000+ تومان</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Price and Add to Cart -->
+                    <div class="product-purchase">
+                        <div class="product-price-box">
+                            <span class="price-label">قیمت:</span>
+                            <span class="product-final-price" id="final-price">1,338,000 تومان</span>
+                        </div>
+                        <button class="add-to-cart-btn" id="add-to-cart-main">
+                            افزودن به سبد خرید
+                        </button>
+                    </div>
+
+                    <!-- Product Meta -->
+                    <div class="product-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-tag"></i>
+                            <span>کد کالا:</span>
+                            <span class="meta-value">mp2860.8</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-truck"></i>
+                            <span>ارسال رایگان:</span>
+                            <span class="meta-value">(مخصوص شهر تهران)</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            <span>زمان تحویل:</span>
+                            <span class="meta-value">حداکثر ۲ روز (سفارشات تهران، پس از تماس تلفنی)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar Ad -->
+                <div class="product-sidebar">
+                    <div class="sidebar-ad">
+                        <div class="ad-content">
+                            <div class="ad-icon">
+                                <i class="fas fa-store"></i>
+                            </div>
+                            <h3 class="ad-title">خرید اقساطی از خانه ما پی</h3>
+                            <p class="ad-subtitle">پرداخت فصلی! اینستپی</p>
+                            <p class="ad-description">۴ قسط ماهانه بدون کاربرد</p>
+                            <div class="ad-badge">موجود در انبار</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Related Products Section -->
+    <section class="related-products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">محصولات مرتبط</h2>
+                <div class="section-nav">
+                    <button class="nav-btn prev-btn" data-section="related-products"><i class="fas fa-chevron-right"></i></button>
+                    <button class="nav-btn next-btn" data-section="related-products"><i class="fas fa-chevron-left"></i></button>
+                </div>
+            </div>
+            <div class="products-scroll" id="related-products">
+                <!-- Product 1 -->
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1547826039-bfc35e0f1ea8?w=400&h=400&fit=crop" alt="تابلو نقاشی مدرن طبیعت">
+                        <span class="discount-badge">15%</span>
+                    </div>
+                    <h3 class="product-name">تابلو نقاشی مدرن طبیعت</h3>
+                    <div class="product-price">
+                        <span class="current-price">2,550,000 تومان</span>
+                        <span class="old-price">3,000,000 تومان</span>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=400&h=400&fit=crop" alt="تابلو دیواری سه‌تکه مدرن">
+                        <span class="discount-badge">20%</span>
+                    </div>
+                    <h3 class="product-name">تابلو دیواری سه‌تکه مدرن</h3>
+                    <div class="product-price">
+                        <span class="current-price">3,600,000 تومان</span>
+                        <span class="old-price">4,500,000 تومان</span>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=400&h=400&fit=crop" alt="تابلو مدرن چهره">
+                        <span class="discount-badge">5%</span>
+                    </div>
+                    <h3 class="product-name">تابلو مدرن چهره</h3>
+                    <div class="product-price">
+                        <span class="current-price">2,660,000 تومان</span>
+                        <span class="old-price">2,800,000 تومان</span>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1549490349-8643362247b5?w=400&h=400&fit=crop" alt="تابلو مدرن هندسی">
+                        <span class="discount-badge">12%</span>
+                    </div>
+                    <h3 class="product-name">تابلو مدرن هندسی</h3>
+                    <div class="product-price">
+                        <span class="current-price">2,816,000 تومان</span>
+                        <span class="old-price">3,200,000 تومان</span>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?w=400&h=400&fit=crop" alt="تابلو مدرن سیاه و سفید">
+                        <span class="discount-badge">8%</span>
+                    </div>
+                    <h3 class="product-name">تابلو مدرن سیاه و سفید</h3>
+                    <div class="product-price">
+                        <span class="current-price">2,668,000 تومان</span>
+                        <span class="old-price">2,900,000 تومان</span>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=400&h=400&fit=crop" alt="تابلو مدرن رنگارنگ">
+                        <span class="discount-badge">10%</span>
+                    </div>
+                    <h3 class="product-name">تابلو مدرن رنگارنگ</h3>
+                    <div class="product-price">
+                        <span class="current-price">3,150,000 تومان</span>
+                        <span class="old-price">3,500,000 تومان</span>
+                    </div>
+                </div>
+                <!-- Product 7 -->
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1551732998-9c50c152111a?w=400&h=400&fit=crop" alt="تابلو مدرن مینیمال">
+                        <span class="discount-badge">7%</span>
+                    </div>
+                    <h3 class="product-name">تابلو مدرن مینیمال</h3>
+                    <div class="product-price">
+                        <span class="current-price">2,511,000 تومان</span>
+                        <span class="old-price">2,700,000 تومان</span>
+                    </div>
+                </div>
+                <!-- Product 8 -->
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1582139329536-e7284fece509?w=400&h=400&fit=crop" alt="تابلو انتزاعی مدرن">
+                        <span class="discount-badge">18%</span>
+                    </div>
+                    <h3 class="product-name">تابلو انتزاعی مدرن</h3>
+                    <div class="product-price">
+                        <span class="current-price">3,280,000 تومان</span>
+                        <span class="old-price">4,000,000 تومان</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Details Tabs Section -->
+    <section class="product-tabs-section">
+        <div class="container">
+            <div class="tabs-wrapper">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="complete-description">
+                        <i class="fas fa-align-right"></i>
+                        توضیحات کامل
+                    </button>
+                    <button class="tab-btn" data-tab="specifications">
+                        <i class="fas fa-list-ul"></i>
+                        مشخصات فنی
+                    </button>
+                    <button class="tab-btn" data-tab="reviews">
+                        <i class="fas fa-comments"></i>
+                        نظرها درباره کالا
+                    </button>
+                </div>
+
+                <div class="tabs-content">
+                    <!-- Complete Description Tab -->
+                    <div class="tab-panel active" id="complete-description">
+                        <div class="tab-content">
+                            <h3>تابلوها</h3>
+                            <p>
+                                تابلوها از تنها عناصر دکوراتیوی به شمار می آیند که در هر فضایی نشان دهنده شخصیت و سبک و سلیقه شما هستند.
+                            </p>
+                            <p>
+                                از تابلوایی که شما داخل اتاق خود استفاده می کنید گرفته تا تابلو هایی که دیوار اصلی خانه (پذیرایی و حال) شما را دیزاین میکنند میتوان کاملا سلیقه و شخصیت و حتی خلق و خوی شما را حدس زد.
+                            </p>
+                            
+                            <h3>برای انتخاب تابلوی مناسب:</h3>
+                            <p>
+                                برای انتخاب تابلوی مناسب ابتدا دیوار فضایی که میخواهید با تابلو دیزاین کنید را حتما اندازه بگیرید و تابلویی با سایز مناسب بنا به سبک خانه خود انتخاب کنید. سپس به چیدمان و رنگ قالب فضا توجه کنید بعد از این ۲ نکته میتوانید به سمت انتخاب طراحی بروید برای انتخاب طرح مناسب علاوه بر زیبایی تابلو همیشه به این نکته توجه کنید که تابلوی دیواری از اصلی ترین عناصری است در نگاه اول به چشم می آید پس طرح تابلوی شما شناسنامه شخصیت شما و فضای شماست.
+                            </p>
+
+                            <h3>تابلو های دیجیتال آرت:</h3>
+                            <p>
+                                تابلو های دیجیتال آرت خانه شما با طراحی های خاص و با در نظر گرفتن، سلیقه و اصالت ایرانی تابلوهایی با سبکی مدرن همراه با رنگ و حسی ایرانی (خطوط نستعلیق، و یا طرح ها و نمادهای ایرانی) گرد هم آورده تا شما بتوانید زیبایی و اصالت را با هم در خانه خود داشته باشید.
+                            </p>
+
+                            <h3>مشخصات این محصول:</h3>
+                            <p>
+                                تابلو دیواری طرح ۵ طراحی زیبا و خاص تلفیق عکس و نقاشی با کیفیت بسیار بالا چاپ دیجیتال و پرینت بر روی بوم نقیس (ضد آب، نور، مواد شویننده و با ضمانت ۲۰ساله رنگ قابل سفارش در ۸ سایز و به دو صورت:
+                            </p>
+                            <ul>
+                                <li><strong>۱. نرمال:</strong> چاپ ساده</li>
+                                <li><strong>۲. برجسته:</strong> چاپ به همراه هنر برجسته سازی با تکنیک آکرلیک توسط کار دست هنرمندان</li>
+                            </ul>
+                            <p>
+                                پارچه تمام تابلوها بوم نقیس و چارچوب تابلوها از چوب روس با ضخامت ۵ سانتی متر می باشد.
+                            </p>
+                            <p class="warranty-note">
+                                <i class="fas fa-shield-alt"></i>
+                                ذکر است که این اثر دارای ۵ سال ضمانت کیفیتی ویژه از طرف گالری می باشد.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Specifications Tab -->
+                    <div class="tab-panel" id="specifications">
+                        <div class="tab-content">
+                            <div class="specifications-table">
+                                <div class="spec-row">
+                                    <div class="spec-label">نوع محصول</div>
+                                    <div class="spec-value">تابلو دیواری دکوراتیو</div>
+                                </div>
+                                <div class="spec-row">
+                                    <div class="spec-label">جنس بوم</div>
+                                    <div class="spec-value">بوم نقیس (کانواس) با کیفیت بالا</div>
+                                </div>
+                                <div class="spec-row">
+                                    <div class="spec-label">نوع چاپ</div>
+                                    <div class="spec-value">چاپ دیجیتال با پرینتر حرفه‌ای</div>
+                                </div>
+                                <div class="spec-row">
+                                    <div class="spec-label">جنس قاب</div>
+                                    <div class="spec-value">چوب روس طبیعی</div>
+                                </div>
+                                <div class="spec-row">
+                                    <div class="spec-label">ضخامت قاب</div>
+                                    <div class="spec-value">۵ سانتی متر</div>
+                                </div>
+                                <div class="spec-row">
+                                    <div class="spec-label">مقاومت</div>
+                                    <div class="spec-value">ضد آب، ضد نور، مقاوم در برابر مواد شوینده</div>
+                                </div>
+                                <div class="spec-row">
+                                    <div class="spec-label">رنگ قاب</div>
+                                    <div class="spec-value">طبیعی (قابل سفارش در رنگ‌های مختلف)</div>
+                                </div>
+                                <div class="spec-row">
+                                    <div class="spec-label">سایزهای موجود</div>
+                                    <div class="spec-value">50×70، 100×70، 110×80، 125×90، 140×100، 150×110</div>
+                                </div>
+                                <div class="spec-row">
+                                    <div class="spec-label">کشور سازنده</div>
+                                    <div class="spec-value">ایران</div>
+                                </div>
+                                <div class="spec-row">
+                                    <div class="spec-label">گارانتی</div>
+                                    <div class="spec-value">۵ سال ضمانت کیفیتی گالری</div>
+                                </div>
+                                <div class="spec-row">
+                                    <div class="spec-label">نحوه نصب</div>
+                                    <div class="spec-value">قابل نصب با میخ یا آویز دیواری</div>
+                                </div>
+                                <div class="spec-row">
+                                    <div class="spec-label">وزن تقریبی</div>
+                                    <div class="spec-value">بسته به سایز انتخابی (۱ تا ۳ کیلوگرم)</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reviews Tab -->
+                    <div class="tab-panel" id="reviews">
+                        <div class="tab-content">
+                            <div class="reviews-summary">
+                                <div class="rating-overview">
+                                    <div class="rating-number">5.0</div>
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <div class="rating-count">بر اساس ۱۲ نظر</div>
+                                </div>
+                                <button class="write-review-btn">
+                                    <i class="fas fa-pen"></i>
+                                    نوشتن نظر جدید
+                                </button>
+                            </div>
+
+                            <div class="reviews-list">
+                                <!-- Review 1 -->
+                                <div class="review-item">
+                                    <div class="review-header">
+                                        <div class="reviewer-info">
+                                            <div class="reviewer-avatar">
+                                                <i class="fas fa-user"></i>
+                                            </div>
+                                            <div class="reviewer-details">
+                                                <h4 class="reviewer-name">محمد احمدی</h4>
+                                                <div class="review-date">۱۵ آبان ۱۴۰۲</div>
+                                            </div>
+                                        </div>
+                                        <div class="review-rating">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <div class="review-content">
+                                        <p>تابلو بسیار زیبا و با کیفیتی بود. کاملا مطابق با تصویر و حتی بهتر از انتظارم. قاب چوبی محکم و چاپ با کیفیت عالی. توصیه میکنم.</p>
+                                    </div>
+                                </div>
+
+                                <!-- Review 2 -->
+                                <div class="review-item">
+                                    <div class="review-header">
+                                        <div class="reviewer-info">
+                                            <div class="reviewer-avatar">
+                                                <i class="fas fa-user"></i>
+                                            </div>
+                                            <div class="reviewer-details">
+                                                <h4 class="reviewer-name">سارا کریمی</h4>
+                                                <div class="review-date">۸ آبان ۱۴۰۲</div>
+                                            </div>
+                                        </div>
+                                        <div class="review-rating">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <div class="review-content">
+                                        <p>من سایز ۱۰۰×۷۰ رو سفارش دادم و واقعا عالی شد. دقیقا همون چیزی بود که برای پذیرایی می‌خواستم. رنگ‌ها خیلی زنده و شاد هستن.</p>
+                                    </div>
+                                </div>
+
+                                <!-- Review 3 -->
+                                <div class="review-item">
+                                    <div class="review-header">
+                                        <div class="reviewer-info">
+                                            <div class="reviewer-avatar">
+                                                <i class="fas fa-user"></i>
+                                            </div>
+                                            <div class="reviewer-details">
+                                                <h4 class="reviewer-name">رضا محمدی</h4>
+                                                <div class="review-date">۲ آبان ۱۴۰۲</div>
+                                            </div>
+                                        </div>
+                                        <div class="review-rating">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="far fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <div class="review-content">
+                                        <p>تابلو خوبیه ولی زمان ارسال کمی طولانی بود. در کل از کیفیت راضی هستم و ارزش خریدشو داره.</p>
+                                    </div>
+                                </div>
+
+                                <!-- Review 4 -->
+                                <div class="review-item">
+                                    <div class="review-header">
+                                        <div class="reviewer-info">
+                                            <div class="reviewer-avatar">
+                                                <i class="fas fa-user"></i>
+                                            </div>
+                                            <div class="reviewer-details">
+                                                <h4 class="reviewer-name">مریم حسینی</h4>
+                                                <div class="review-date">۲۷ مهر ۱۴۰۲</div>
+                                            </div>
+                                        </div>
+                                        <div class="review-rating">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <div class="review-content">
+                                        <p>خیلی خوشحالم که این تابلو رو خریدم. فضای خونمون رو کاملا متحول کرد. بسته‌بندی هم عالی بود و سالم رسید.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize product page
+        document.addEventListener('DOMContentLoaded', () => {
+            // Get product data from URL parameters or localStorage
+            const urlParams = new URLSearchParams(window.location.search);
+            const productName = urlParams.get('name') || localStorage.getItem('selectedProductName');
+            const productImage = urlParams.get('image') || localStorage.getItem('selectedProductImage');
+            const productPrice = urlParams.get('price') || localStorage.getItem('selectedProductPrice');
+            
+            // Update product details if data exists
+            if (productName) {
+                document.getElementById('product-title').textContent = productName;
+            }
+            if (productImage) {
+                document.getElementById('main-product-image').src = productImage;
+            }
+            
+            // Handle size selection
+            const sizeOptions = document.querySelectorAll('input[name="size"]');
+            sizeOptions.forEach(option => {
+                option.addEventListener('change', function() {
+                    const price = this.getAttribute('data-price');
+                    const formattedPrice = parseInt(price).toLocaleString('fa-IR');
+                    document.getElementById('final-price').textContent = formattedPrice + ' تومان';
+                });
+            });
+            
+            // Handle add to cart (persist to localStorage)
+            document.getElementById('add-to-cart-main').addEventListener('click', function() {
+                const selectedSize = document.querySelector('input[name="size"]:checked');
+                if (!selectedSize) return;
+
+                const title = document.getElementById('product-title').textContent;
+                const size = selectedSize.value;
+                const priceNumber = parseInt(selectedSize.getAttribute('data-price')) || 0;
+                const priceLabel = priceNumber.toLocaleString() + ' تومان';
+                const image = document.getElementById('main-product-image').src;
+
+                const id = (title + '-' + size).replace(/\s+/g, '-').toLowerCase();
+                const name = `${title} (${size})`;
+
+                let cart = JSON.parse(localStorage.getItem('cart')) || [];
+                const existing = cart.find(it => it.id === id);
+                if (existing) {
+                    existing.quantity += 1;
+                } else {
+                    cart.push({ id, name, price: priceLabel, priceNumber, oldPrice: '', image, discount: '', quantity: 1 });
+                }
+                localStorage.setItem('cart', JSON.stringify(cart));
+
+                // Update badge to total quantity
+                const totalQty = cart.reduce((s, it) => s + (parseInt(it.quantity) || 0), 0);
+                const badge = document.querySelector('.badge');
+                if (badge) {
+                    badge.textContent = totalQty;
+                    badge.style.transform = 'scale(1.5)';
+                    badge.style.background = '#4CAF50';
+                    setTimeout(() => {
+                        badge.style.transform = 'scale(1)';
+                        badge.style.background = '#ff4444';
+                    }, 300);
+                }
+
+                showNotification('محصول با موفقیت به سبد خرید اضافه شد!');
+            });
+            
+            // Handle wishlist (persist to localStorage)
+            const wishlistBtn = document.querySelector('.wishlist-btn');
+            function buildProductForWishlist() {
+                const title = document.getElementById('product-title').textContent.trim();
+                const image = document.getElementById('main-product-image').src;
+                const selectedSize = document.querySelector('input[name="size"]:checked');
+                const priceNumber = selectedSize ? parseInt(selectedSize.getAttribute('data-price')) || 0 : 0;
+                const price = priceNumber ? (priceNumber.toLocaleString() + ' تومان') : (document.getElementById('final-price')?.textContent || '');
+                return {
+                    id: title.replace(/\s+/g, '-').toLowerCase(),
+                    name: title,
+                    price,
+                    oldPrice: '',
+                    image,
+                    discount: ''
+                };
+            }
+            // Initialize heart icon state based on wishlist
+            try {
+                const productForState = buildProductForWishlist();
+                if (typeof isInWishlist === 'function' && isInWishlist(productForState.id)) {
+                    wishlistBtn.classList.add('active');
+                    const icon = wishlistBtn.querySelector('i');
+                    icon.classList.remove('far');
+                    icon.classList.add('fas');
+                }
+            } catch (e) {}
+
+            wishlistBtn.addEventListener('click', function() {
+                const icon = this.querySelector('i');
+                const product = buildProductForWishlist();
+                let added = false;
+                if (typeof toggleWishlist === 'function') {
+                    added = toggleWishlist(product);
+                } else if (typeof addToWishlist === 'function') {
+                    // Fallback if toggle not available
+                    added = addToWishlist(product);
+                }
+                if (added) {
+                    this.classList.add('active');
+                    icon.classList.remove('far');
+                    icon.classList.add('fas');
+                } else {
+                    this.classList.remove('active');
+                    icon.classList.remove('fas');
+                    icon.classList.add('far');
+                }
+                if (typeof updateWishlistBadge === 'function') updateWishlistBadge();
+            });
+
+            // Handle tabs
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            const tabPanels = document.querySelectorAll('.tab-panel');
+
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetTab = this.getAttribute('data-tab');
+
+                    // Remove active class from all buttons and panels
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    tabPanels.forEach(panel => panel.classList.remove('active'));
+
+                    // Add active class to clicked button and corresponding panel
+                    this.classList.add('active');
+                    document.getElementById(targetTab).classList.add('active');
+                });
+            });
+
+            // Handle related products click
+            const relatedProducts = document.querySelectorAll('#related-products .product-item');
+            relatedProducts.forEach(item => {
+                item.addEventListener('click', function() {
+                    const productName = this.querySelector('.product-name').textContent;
+                    const productImage = this.querySelector('.product-image img').src;
+                    const productPrice = this.querySelector('.current-price').textContent;
+                    
+                    // Store product data
+                    localStorage.setItem('selectedProductName', productName);
+                    localStorage.setItem('selectedProductImage', productImage);
+                    localStorage.setItem('selectedProductPrice', productPrice);
+                    
+                    // Reload page with new product
+                    window.location.href = `product.html?name=${encodeURIComponent(productName)}&image=${encodeURIComponent(productImage)}&price=${encodeURIComponent(productPrice)}`;
+                });
+            });
+        });
+    </script>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Top Contact Bar -->
+        <div class="footer-top-bar">
+            <div class="container">
+                <div class="footer-contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@khaneyeshoma.ir">info@khaneyeshoma.ir</a>
+                    </div>
+                    <div class="contact-separator">|</div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:02144432685">021-44432685</a>
+                    </div>
+                </div>
+                <div class="footer-working-hours">
+                    <p>قیمت های درج شده در مقابل محصولات بروز میباشد و همچنین ارسال به سراسر کشور توسط شرکتهای باربری و پستی</p>
+                    <p>انجام میگیرد.(ساعات کاری ما شنبه تا چهارشنبه از ساعت <strong>9 الی 17</strong> و روز پنجشنبه از ساعت <strong>9 الی 12:30</strong> میباشد)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Footer Content -->
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Column 1: اطلاعات -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">اطلاعات</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> قوانین مربوط به لغو، برگشت و ارسال کالا</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> حریم خصوصی</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> شرایط استفاده</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> درباره ما</a></li>
+                            <li><a href="contact.html"><i class="fas fa-angle-left"></i> تماس با ما</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> نقشه سایت</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: خدمات مشتری -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">خدمات مشتری</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> جستجو</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> اخبار</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> وبلاگ</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> کالاهای جدید</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: حساب کاربری شما -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">حساب کاربری شما</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> حساب کاربری من</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> سفارشات</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> آدرس ها</a></li>
+                            <li><a href="cart.html"><i class="fas fa-angle-left"></i> سبد خرید</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> لیست مورد علاقه</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: ما را دنبال کنید -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">ما را دنبال کنید</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link" title="اینستاگرام">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link" title="تلگرام">
+                                <i class="fab fa-telegram"></i>
+                            </a>
+                            <a href="#" class="social-link" title="واتساپ">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="#" class="social-link" title="یوتیوب">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                        
+                        <h4 class="newsletter-title">خبرنامه</h4>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="...ایمیل خود را وارد کنید" class="newsletter-input">
+                            <button type="submit" class="newsletter-btn">اشتراک</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Footer Description -->
+                <div class="footer-description">
+                    <h3>خرید اینترنتی وسایل تزیینی ارزان در فروشگاه اینترنتی خانه شما</h3>
+                    <p>
+                        فروشگاه اینترنتی خانه شما با در نظر گرفتن سلیقه و نیاز شما در خرید لوازم دکوری مثل، همیشه در تلاش است که با کیفیت‌ترین و متنوع‌ترین محصولات جهت خرید اینترنتی وسایل تزیینی ارزان و باکیفیت را به شما عزیزان ارائه دهد، از این رو یکی از اصلی‌ترین هدف های ما، حذف واسطه و کنترل قیمت با حفظ بالاترین کیفیت برای شما خریداران محترم می‌باشد.
+                    </p>
+                    <p>
+                        شما می‌توانید انواع لوازم دکوراسیون منزل اعم از آباژور و لوستر، تابلو دیواری، ساعت، میز تلویزیون، ظروف پخت و پز و یا میز و صندلی این و صدها وسایل دیگر خانه خود را با بهترین کیفیت و ارزان‌ترین قیمت از سایت خانه شما خریداری کنید و آن را درب منزل خود با خیال راحت از نظر عملکرد و کیفیت محصول دریافت نمایید، فروشگاه خانه شما با اخذ <strong>نماد اعتماد الکترونیک ستاره دار</strong> شرایط را برای یک خرید اینترنتی همراه با آرامش هرچه بیشتر را برای شما همراهان فراهم نموده است.
+                    </p>
+                    <p>
+                        ما همواره سعی بر آن داریم تا کالای با کیفیت را در کنار قیمت مناسب، در اختیار شما همراهان گرانقدر قرار دهیم تا یک تجربه شیرین از خرید وسایل دکوراسیون منزل و تجربه نمایید. ارسال تمام محصولات به سراسر کشور امکان پذیر بوده و محدودیتی برای ارسال کالا به دل کشور وجود ندارد.
+                    </p>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="footer-badges">
+                    <div class="badge-item">
+                        <img src="logo-enamad_548.png" alt="نماد اعتماد الکترونیک">
+                    </div>
+                    <div class="badge-item">
+                        <img src="samandehi.jpg" alt="ساماندهی">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 فروشگاه اینترنتی خانه شما. همه حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
+

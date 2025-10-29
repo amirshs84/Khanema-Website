@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خانه‌ما - فروشگاه اینترنتی</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Icons Left -->
+                <div class="header-icons">
+                    <a href="cart.html" class="icon-item">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge">0</span>
+                    </a>
+                    <a href="wishlist.html" class="icon-item">
+                        <i class="fas fa-heart"></i>
+                        <span class="wishlist-badge">0</span>
+                    </a>
+                    <div class="icon-item user-menu">
+                        <i class="fas fa-user"></i>
+                        <span>ورود / ثبت نام</span>
+                        <i class="fas fa-chevron-down"></i>
+                        <div class="user-dropdown">
+                            <a href="login.html" class="dropdown-item">
+                                <i class="fas fa-sign-in-alt"></i>
+                                ورود به سیستم
+                            </a>
+                            <a href="register.html" class="dropdown-item">
+                                <i class="fas fa-user-plus"></i>
+                                ثبت نام
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-bar">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <input type="text" placeholder="جستجوی کالا : نام،گروه،کد،دستفارش...">
+                </div>
+
+                <!-- Logo -->
+                <div class="logo">
+                    <img src="greenhouse-5050163.png" alt="لوگو خانه‌ما">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-bars"></i>
+                        دسته بندی‌ها
+                        <i class="fas fa-chevron-down dropdown-icon"></i>
+                    </a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-content">
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-image"></i>
+                                    تابلو دیواری
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#modern-art">تابلو تزئینی مدرن</a></li>
+                                    <li><a href="#modern-art">تابلو دکوری مدرن و مینیمال</a></li>
+                                    <li><a href="#modern-art">تابلو اتاق کودک و نوجوان</a></li>
+                                    <li><a href="#modern-art">تابلو چند تکه و پانل</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-lightbulb"></i>
+                                    آباژور و لوستر
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#chandelier">لوستر فلزی مدرن</a></li>
+                                    <li><a href="#chandelier">لوستر کلاسیک</a></li>
+                                    <li><a href="#chandelier">آباژور رومیزی</a></li>
+                                    <li><a href="#chandelier">چراغ دیواری</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-bed"></i>
+                                    اتاق خواب
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#bedroom">سرویس خواب کامل</a></li>
+                                    <li><a href="#bedroom">تخت دو نفره</a></li>
+                                    <li><a href="#bedroom">تخت یک نفره</a></li>
+                                    <li><a href="#bedroom">کمد و دراور</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-star"></i>
+                                    لوازم دکوری فانتزی
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#special">ساعت دیواری</a></li>
+                                    <li><a href="#special">مجسمه و تندیس</a></li>
+                                    <li><a href="#special">گلدان و گل مصنوعی</a></li>
+                                    <li><a href="#special">آینه دکوراتیو</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-chair"></i>
+                                    میز و صندلی
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#dining">میز ناهارخوری</a></li>
+                                    <li><a href="#dining">صندلی ناهارخوری</a></li>
+                                    <li><a href="#dining">میز تحریر</a></li>
+                                    <li><a href="#dining">صندلی اداری</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-couch"></i>
+                                    سالن نشیمن
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#sofa-bed">مبل راحتی</a></li>
+                                    <li><a href="#sofa-bed">مبل تختخواب‌شو</a></li>
+                                    <li><a href="#special">میز جلو مبلی</a></li>
+                                    <li><a href="#special">میز تلویزیون</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-home"></i>
+                                    ساختمان و حیاط
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#shoe-rack">جاکفشی</a></li>
+                                    <li><a href="#bookshelf">کتابخانه</a></li>
+                                    <li><a href="#special">آلاچیق و پرگولا</a></li>
+                                    <li><a href="#special">مبلمان باغی</a></li>
+                                </ul>
+                            </div>
+                            <div class="category-column">
+                                <h3 class="category-title">
+                                    <i class="fas fa-cut"></i>
+                                    پرده اتاق خواب و پذیرایی
+                                </h3>
+                                <ul class="subcategory-list">
+                                    <li><a href="#special">پرده اتاق خواب</a></li>
+                                    <li><a href="#special">پرده پذیرایی</a></li>
+                                    <li><a href="#special">پرده آشپزخانه</a></li>
+                                    <li><a href="#special">پرده حمام</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fas fa-user-circle"></i>
+                        حساب کاربری من
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-blog"></i>
+                        وبلاگ
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">
+                        <i class="fas fa-phone"></i>
+                        تماس با ما
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="hero-section">
+                <!-- Main Slider -->
+                <div class="main-slider">
+                    <div class="slider-content active">
+                        <div class="slider-text">
+                            <h1 class="slider-title">خرید اقساطی</h1>
+                            <h2 class="slider-subtitle">از خانه شما</h2>
+                            <p class="slider-description">
+                                با<span class="highlight">اسنپ‌پی</span>؛<br>
+                                الان بخر ، بعد پرداخت کن!
+                            </p>
+                            <div class="slider-tag">
+                                <i class="fas fa-star"></i>
+                                خرید اقساطی از خانه‌ما
+                            </div>
+                        </div>
+                        <div class="slider-image">
+                            <img src="https://images.unsplash.com/photo-1634128221889-82ed6efebfc3?w=500&h=500&fit=crop" alt="کیف پول">
+                        </div>
+                        <div class="slider-navigation">
+                            <button class="slider-prev"><i class="fas fa-chevron-right"></i></button>
+                            <div class="slider-dots">
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <button class="slider-next"><i class="fas fa-chevron-left"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Cards -->
+                <div class="product-cards">
+                    <!-- Card 1 -->
+                    <div class="product-card">
+                        <div class="card-content">
+                            <h3 class="card-title">انواع تخت و سرویس خواب</h3>
+                            <button class="card-btn">خرید</button>
+                        </div>
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=500&h=300&fit=crop" alt="تخت و سرویس خواب">
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="product-card">
+                        <div class="card-content">
+                            <h3 class="card-title">انواع ساعت دیواری لوکس</h3>
+                            <button class="card-btn">خرید</button>
+                        </div>
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=500&h=300&fit=crop" alt="ساعت دیواری">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Product Sections -->
+        <div class="container">
+            <!-- تابلو دکوراتیو مدرن -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">تابلو دکوراتیو مدرن</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="modern-art"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="modern-art"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="modern-art">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=400&h=400&fit=crop" alt="تابلو مدرن انتزاعی">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">تابلو مدرن انتزاعی</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,250,000 تومان</span>
+                            <span class="old-price">2,500,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1547826039-bfc35e0f1ea8?w=400&h=400&fit=crop" alt="تابلو نقاشی مدرن طبیعت">
+                            <span class="discount-badge">15%</span>
+                        </div>
+                        <h3 class="product-name">تابلو نقاشی مدرن طبیعت</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,550,000 تومان</span>
+                            <span class="old-price">3,000,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1536924940846-227afb31e2a5?w=400&h=400&fit=crop" alt="تابلو دیواری سه‌تکه مدرن">
+                            <span class="discount-badge">20%</span>
+                        </div>
+                        <h3 class="product-name">تابلو دیواری سه‌تکه مدرن</h3>
+                        <div class="product-price">
+                            <span class="current-price">3,600,000 تومان</span>
+                            <span class="old-price">4,500,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=400&h=400&fit=crop" alt="تابلو مدرن چهره">
+                            <span class="discount-badge">5%</span>
+                        </div>
+                        <h3 class="product-name">تابلو مدرن چهره</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,660,000 تومان</span>
+                            <span class="old-price">2,800,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1549490349-8643362247b5?w=400&h=400&fit=crop" alt="تابلو مدرن هندسی">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name">تابلو مدرن هندسی</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,816,000 تومان</span>
+                            <span class="old-price">3,200,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?w=400&h=400&fit=crop" alt="تابلو مدرن سیاه و سفید">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">تابلو مدرن سیاه و سفید</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,668,000 تومان</span>
+                            <span class="old-price">2,900,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=400&h=400&fit=crop" alt="تابلو مدرن رنگارنگ">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">تابلو مدرن رنگارنگ</h3>
+                        <div class="product-price">
+                            <span class="current-price">3,150,000 تومان</span>
+                            <span class="old-price">3,500,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1551732998-9c50c152111a?w=400&h=400&fit=crop" alt="تابلو مدرن مینیمال">
+                            <span class="discount-badge">7%</span>
+                        </div>
+                        <h3 class="product-name">تابلو مدرن مینیمال</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,511,000 تومان</span>
+                            <span class="old-price">2,700,000 تومان</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- کالاهای ویژه -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">کالاهای ویژه</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="special"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="special"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="special">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=400&h=400&fit=crop" alt="میز تلویزیون مدل ستاره">
+                            <span class="discount-badge">29%</span>
+                        </div>
+                        <h3 class="product-name">میز تلویزیون مدل ستاره</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,866,000 تومان</span>
+                            <span class="old-price">12,545,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?w=400&h=400&fit=crop" alt="کافی بار مینیمال">
+                            <span class="discount-badge">23%</span>
+                        </div>
+                        <h3 class="product-name">کافی بار مینیمال</h3>
+                        <div class="product-price">
+                            <span class="current-price">11,375,000 تومان</span>
+                            <span class="old-price">15,000,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1551298370-9d3d53740c72?w=400&h=400&fit=crop" alt="ساعت دیواری پر چراغ دار">
+                            <span class="discount-badge">26%</span>
+                        </div>
+                        <h3 class="product-name">ساعت دیواری پر چراغ دار</h3>
+                        <div class="product-price">
+                            <span class="current-price">4,604,000 تومان</span>
+                            <span class="old-price">6,240,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=400&fit=crop" alt="سرویس تختخواب دو نفره اطلس">
+                            <span class="discount-badge">17%</span>
+                        </div>
+                        <h3 class="product-name">سرویس تختخواب دو نفره اطلس</h3>
+                        <div class="product-price">
+                            <span class="current-price">11,692,000 تومان</span>
+                            <span class="old-price">14,112,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=400&h=400&fit=crop" alt="ساعت دیواری ماه چراغ دار">
+                            <span class="discount-badge">14%</span>
+                        </div>
+                        <h3 class="product-name">ساعت دیواری ماه چراغ دار</h3>
+                        <div class="product-price">
+                            <span class="current-price">5,089,000 تومان</span>
+                            <span class="old-price">5,781,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1598300188904-f75edb40d1b8?w=400&h=400&fit=crop" alt="میز ناهارخوری DTKH36">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">میز ناهارخوری DTKH36</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,293,000 تومان</span>
+                            <span class="old-price">7,900,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=400&h=400&fit=crop" alt="کمد باشگاهی GLNF109">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name">کمد باشگاهی GLNF109</h3>
+                        <div class="product-price">
+                            <span class="current-price">6,800,000 تومان</span>
+                            <span class="old-price">7,700,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop" alt="تخت سنتی چهار نفره Trk243">
+                            <span class="discount-badge">6%</span>
+                        </div>
+                        <h3 class="product-name">تخت سنتی چهار نفره Trk243</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,524,970 تومان</span>
+                            <span class="old-price">9,070,000 تومان</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- میز و صندلی -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">میز و صندلی</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="dining"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="dining"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="dining">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=400&h=400&fit=crop" alt="میز ناهارخوری DTB43">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">میز ناهارخوری DTB43</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,293,000 تومان</span>
+                            <span class="old-price">8,100,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1615066390971-03e4e1c36ddf?w=400&h=400&fit=crop" alt="میز ناهارخوری DTKH36">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">میز ناهارخوری DTKH36</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,293,000 تومان</span>
+                            <span class="old-price">7,928,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1595428774638-6e14e853b124?w=400&h=400&fit=crop" alt="میز ناهارخوری DTKH35">
+                            <span class="discount-badge">9%</span>
+                        </div>
+                        <h3 class="product-name">میز ناهارخوری DTKH35</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,000,000 تومان</span>
+                            <span class="old-price">7,700,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1595858808543-f47d3e7e4971?w=400&h=400&fit=crop" alt="میز ناهارخوری گرد DTB24">
+                            <span class="discount-badge">5%</span>
+                        </div>
+                        <h3 class="product-name">میز ناهارخوری گرد DTB24</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,470,000 تومان</span>
+                            <span class="old-price">8,915,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1619842805939-f4c99c5c1c8c?w=400&h=400&fit=crop" alt="میز ناهارخوری DTB53">
+                            <span class="discount-badge">5%</span>
+                        </div>
+                        <h3 class="product-name">میز ناهارخوری DTB53</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,470,000 تومان</span>
+                            <span class="old-price">8,915,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1594359529391-fc3409a4f0db?w=400&h=400&fit=crop" alt="میز و صندلی ناهارخوری مدل A12">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name">میز و صندلی ناهارخوری مدل A12</h3>
+                        <div class="product-price">
+                            <span class="current-price">9,200,000 تومان</span>
+                            <span class="old-price">10,450,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?w=400&h=400&fit=crop" alt="میز و صندلی چوبی مدرن">
+                            <span class="discount-badge">15%</span>
+                        </div>
+                        <h3 class="product-name">میز و صندلی چوبی مدرن</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,950,000 تومان</span>
+                            <span class="old-price">10,530,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1565183928294-7d22f2cbf822?w=400&h=400&fit=crop" alt="میز ناهارخوری شش نفره لوکس">
+                            <span class="discount-badge">18%</span>
+                        </div>
+                        <h3 class="product-name">میز ناهارخوری شش نفره لوکس</h3>
+                        <div class="product-price">
+                            <span class="current-price">12,300,000 تومان</span>
+                            <span class="old-price">15,000,000 تومان</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- سرویس خواب -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">سرویس خواب</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="bedroom"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="bedroom"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="bedroom">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=400&h=400&fit=crop" alt="تخت سنتی ۶۰*۱۲۰ مدل TrK252">
+                            <span class="discount-badge">6%</span>
+                        </div>
+                        <h3 class="product-name">تخت سنتی ۶۰*۱۲۰ مدل TrK252</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,524,970 تومان</span>
+                            <span class="old-price">9,070,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1505693314120-0d443867891c?w=400&h=400&fit=crop" alt="تخت دو نفره مدرن">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">تخت دو نفره مدرن</h3>
+                        <div class="product-price">
+                            <span class="current-price">9,500,000 تومان</span>
+                            <span class="old-price">10,550,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=400&h=400&fit=crop" alt="تخت سنتی چهار نفره Trk243">
+                            <span class="discount-badge">6%</span>
+                        </div>
+                        <h3 class="product-name">تخت سنتی چهار نفره Trk243</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,524,970 تومان</span>
+                            <span class="old-price">9,070,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1560448205-4d9b3e6bb6db?w=400&h=400&fit=crop" alt="تخت سنتی دونفره TrK290">
+                            <span class="discount-badge">7%</span>
+                        </div>
+                        <h3 class="product-name">تخت سنتی دونفره TrK290</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,678,970 تومان</span>
+                            <span class="old-price">9,330,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=400&h=400&fit=crop" alt="سرویس خواب کامل مدرن">
+                            <span class="discount-badge">15%</span>
+                        </div>
+                        <h3 class="product-name">سرویس خواب کامل مدرن</h3>
+                        <div class="product-price">
+                            <span class="current-price">15,300,000 تومان</span>
+                            <span class="old-price">18,000,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=400&h=400&fit=crop" alt="تخت کودک مدل راهبان">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">تخت کودک مدل راهبان</h3>
+                        <div class="product-price">
+                            <span class="current-price">5,520,000 تومان</span>
+                            <span class="old-price">6,000,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1556020685-ae41abfc9365?w=400&h=400&fit=crop" alt="سرویس خواب دو نفره لوکس">
+                            <span class="discount-badge">20%</span>
+                        </div>
+                        <h3 class="product-name">سرویس خواب دو نفره لوکس</h3>
+                        <div class="product-price">
+                            <span class="current-price">16,800,000 تومان</span>
+                            <span class="old-price">21,000,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1616594266537-29b8b7f9b7f2?w=400&h=400&fit=crop" alt="تخت یک نفره مدرن">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name">تخت یک نفره مدرن</h3>
+                        <div class="product-price">
+                            <span class="current-price">6,160,000 تومان</span>
+                            <span class="old-price">7,000,000 تومان</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- لوستر فلزی مدرن -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">لوستر فلزی مدرن پذیرایی و آشپزخانه</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="chandelier"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="chandelier"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="chandelier">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1565518903946-4e9e8ab06b0d?w=400&h=400&fit=crop" alt="لوستر سقفی مدل الیزه ۴">
+                            <span class="discount-badge">5%</span>
+                        </div>
+                        <h3 class="product-name">لوستر سقفی مدل الیزه ۴</h3>
+                        <div class="product-price">
+                            <span class="current-price">311,000 تومان</span>
+                            <span class="old-price">327,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1534889156217-d643df14f14a?w=400&h=400&fit=crop" alt="لوستر آویز سه شعله">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">لوستر آویز سه شعله چشمه نور</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,500,000 تومان</span>
+                            <span class="old-price">2,777,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=400&h=400&fit=crop" alt="لوستر مدرن کد LF60">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">لوستر ام کی لایتینگ مدرن LF60</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,500,000 تومان</span>
+                            <span class="old-price">2,777,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1600091004354-949a69074424?w=400&h=400&fit=crop" alt="لوستر سقفی مدرن S-w6">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">لوستر سقفی ام کی مدرن S-w6</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,500,000 تومان</span>
+                            <span class="old-price">2,777,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1558089687-e1e8e1a6d55f?w=400&h=400&fit=crop" alt="لوستر سقفی نخل ۶۴۴">
+                            <span class="discount-badge">5%</span>
+                        </div>
+                        <h3 class="product-name">لوستر سقفی مدل نخل ۶۴۴</h3>
+                        <div class="product-price">
+                            <span class="current-price">420,000 تومان</span>
+                            <span class="old-price">442,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1541351404028-8c4d4cc3d6b1?w=400&h=400&fit=crop" alt="لوستر مدرن N6604">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">لوستر ام کی لایتینگ مدرن N6604</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,500,000 تومان</span>
+                            <span class="old-price">2,777,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1545606985-f5d68bb1d6e4?w=400&h=400&fit=crop" alt="لوستر امیران مدرن ۷۷۰۱">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">لوستر امیران لایتینگ مدرن ۷۷۰۱</h3>
+                        <div class="product-price">
+                            <span class="current-price">1,650,000 تومان</span>
+                            <span class="old-price">1,793,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=400&h=400&fit=crop" alt="لوستر امیران D7701B">
+                            <span class="discount-badge">9%</span>
+                        </div>
+                        <h3 class="product-name">لوستر امیران لایتینگ D7701B</h3>
+                        <div class="product-price">
+                            <span class="current-price">1,750,000 تومان</span>
+                            <span class="old-price">1,923,000 تومان</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- پرفروش‌ترین‌ها -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">پرفروش‌ترین‌ها</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="bestsellers"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="bestsellers"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="bestsellers">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=400&h=400&fit=crop" alt="میز ناهارخوری DTB43">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">میز ناهارخوری DTB43</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,293,000 تومان</span>
+                            <span class="old-price">8,100,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=400&h=400&fit=crop" alt="کمد باشگاهی GLV106">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">کمد باشگاهی GLV106</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,500,000 تومان</span>
+                            <span class="old-price">8,330,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1619842805939-f4c99c5c1c8c?w=400&h=400&fit=crop" alt="میز ناهارخوری DTB53">
+                            <span class="discount-badge">5%</span>
+                        </div>
+                        <h3 class="product-name">میز ناهارخوری DTB53</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,470,000 تومان</span>
+                            <span class="old-price">8,915,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1560448205-4d9b3e6bb6db?w=400&h=400&fit=crop" alt="تخت سنتی دونفره TrK290">
+                            <span class="discount-badge">7%</span>
+                        </div>
+                        <h3 class="product-name">تخت سنتی دونفره TrK290</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,678,970 تومان</span>
+                            <span class="old-price">9,330,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1598300188904-f75edb40d1b8?w=400&h=400&fit=crop" alt="میز ناهارخوری DTKH36">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">میز ناهارخوری DTKH36</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,293,000 تومان</span>
+                            <span class="old-price">7,928,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=400&h=400&fit=crop" alt="کمد باشگاهی GLNF109">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name">کمد باشگاهی GLNF109</h3>
+                        <div class="product-price">
+                            <span class="current-price">6,800,000 تومان</span>
+                            <span class="old-price">7,730,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1595428774638-6e14e853b124?w=400&h=400&fit=crop" alt="میز ناهارخوری DTKH35">
+                            <span class="discount-badge">9%</span>
+                        </div>
+                        <h3 class="product-name">میز ناهارخوری DTKH35</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,000,000 تومان</span>
+                            <span class="old-price">7,700,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=400&h=400&fit=crop" alt="تخت سنتی چهار نفره Trk243">
+                            <span class="discount-badge">6%</span>
+                        </div>
+                        <h3 class="product-name">تخت سنتی چهار نفره Trk243</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,524,970 تومان</span>
+                            <span class="old-price">9,070,000 تومان</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- مبل تختخواب‌شو -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">مبل تختخواب‌شو</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="sofa-bed"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="sofa-bed"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="sofa-bed">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=400&fit=crop" alt="مبل تختخواب‌شو A1">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">مبل تختخواب‌شو مدل A1</h3>
+                        <div class="product-price">
+                            <span class="current-price">9,500,000 تومان</span>
+                            <span class="old-price">10,550,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1550254478-ead40cc54513?w=400&h=400&fit=crop" alt="مبل تختخواب‌شو B2">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name">مبل تختخواب‌شو مدل B2</h3>
+                        <div class="product-price">
+                            <span class="current-price">10,000,000 تومان</span>
+                            <span class="old-price">11,360,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=400&h=400&fit=crop" alt="مبل تختخواب‌شو C3">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">مبل تختخواب‌شو مدل C3</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,800,000 تومان</span>
+                            <span class="old-price">9,565,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=400&h=400&fit=crop" alt="مبل تختخواب‌شو D4">
+                            <span class="discount-badge">9%</span>
+                        </div>
+                        <h3 class="product-name">مبل تختخواب‌شو مدل D4</h3>
+                        <div class="product-price">
+                            <span class="current-price">9,200,000 تومان</span>
+                            <span class="old-price">10,110,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1588046130717-0eb0c9a3ba15?w=400&h=400&fit=crop" alt="مبل تختخواب‌شو E5">
+                            <span class="discount-badge">15%</span>
+                        </div>
+                        <h3 class="product-name">مبل تختخواب‌شو مدل E5</h3>
+                        <div class="product-price">
+                            <span class="current-price">10,500,000 تومان</span>
+                            <span class="old-price">12,350,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop" alt="مبل تختخواب‌شو F6">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">مبل تختخواب‌شو مدل F6</h3>
+                        <div class="product-price">
+                            <span class="current-price">9,800,000 تومان</span>
+                            <span class="old-price">10,890,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1565183928294-7d22f2cbf822?w=400&h=400&fit=crop" alt="مبل تختخواب‌شو G7">
+                            <span class="discount-badge">7%</span>
+                        </div>
+                        <h3 class="product-name">مبل تختخواب‌شو مدل G7</h3>
+                        <div class="product-price">
+                            <span class="current-price">8,900,000 تومان</span>
+                            <span class="old-price">9,570,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=400&h=400&fit=crop" alt="مبل تختخواب‌شو H8">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">مبل تختخواب‌شو مدل H8</h3>
+                        <div class="product-price">
+                            <span class="current-price">9,300,000 تومان</span>
+                            <span class="old-price">10,110,000 تومان</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- جاکفشی -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">جاکفشی</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="shoe-rack"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="shoe-rack"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="shoe-rack">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1586993451194-fbf9c1afe56c?w=400&h=400&fit=crop" alt="جاکفشی مدرن">
+                            <span class="discount-badge">15%</span>
+                        </div>
+                        <h3 class="product-name">جاکفشی مدرن چوبی</h3>
+                        <div class="product-price">
+                            <span class="current-price">1,530,000 تومان</span>
+                            <span class="old-price">1,800,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1595428773601-92f5eb40c65d?w=400&h=400&fit=crop" alt="جاکفشی فلزی">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">جاکفشی فلزی مدل A12</h3>
+                        <div class="product-price">
+                            <span class="current-price">1,350,000 تومان</span>
+                            <span class="old-price">1,500,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1594359529391-fc3409a4f0db?w=400&h=400&fit=crop" alt="جاکفشی دیواری">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name">جاکفشی دیواری مدرن</h3>
+                        <div class="product-price">
+                            <span class="current-price">1,760,000 تومان</span>
+                            <span class="old-price">2,000,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1551298370-9d3d53740c72?w=400&h=400&fit=crop" alt="جاکفشی کمدی">
+                            <span class="discount-badge">18%</span>
+                        </div>
+                        <h3 class="product-name">جاکفشی کمدی لوکس</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,870,000 تومان</span>
+                            <span class="old-price">3,500,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?w=400&h=400&fit=crop" alt="جاکفشی ایستاده">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">جاکفشی ایستاده مدل B3</h3>
+                        <div class="product-price">
+                            <span class="current-price">1,288,000 تومان</span>
+                            <span class="old-price">1,400,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?w=400&h=400&fit=crop" alt="جاکفشی چند منظوره">
+                            <span class="discount-badge">20%</span>
+                        </div>
+                        <h3 class="product-name">جاکفشی چند منظوره</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,400,000 تومان</span>
+                            <span class="old-price">3,000,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=400&h=400&fit=crop" alt="جاکفشی مخفی">
+                            <span class="discount-badge">14%</span>
+                        </div>
+                        <h3 class="product-name">جاکفشی مخفی درب دار</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,150,000 تومان</span>
+                            <span class="old-price">2,500,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=400&h=400&fit=crop" alt="جاکفشی باکس دار">
+                            <span class="discount-badge">16%</span>
+                        </div>
+                        <h3 class="product-name">جاکفشی باکس دار مدرن</h3>
+                        <div class="product-price">
+                            <span class="current-price">1,890,000 تومان</span>
+                            <span class="old-price">2,250,000 تومان</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- کتابخانه چوبی -->
+            <section class="product-section">
+                <div class="section-header">
+                    <h2 class="section-title">کتابخانه چوبی</h2>
+                    <div class="section-nav">
+                        <button class="nav-btn prev-btn" data-section="bookshelf"><i class="fas fa-chevron-right"></i></button>
+                        <button class="nav-btn next-btn" data-section="bookshelf"><i class="fas fa-chevron-left"></i></button>
+                    </div>
+                </div>
+                <div class="products-scroll" id="bookshelf">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1594620302200-9a762244a156?w=400&h=400&fit=crop" alt="کتابخانه چوبی مدرن">
+                            <span class="discount-badge">12%</span>
+                        </div>
+                        <h3 class="product-name">کتابخانه چوبی مدرن</h3>
+                        <div class="product-price">
+                            <span class="current-price">4,840,000 تومان</span>
+                            <span class="old-price">5,500,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1603380353725-f8a4d39cc41e?w=400&h=400&fit=crop" alt="کتابخانه دیواری">
+                            <span class="discount-badge">15%</span>
+                        </div>
+                        <h3 class="product-name">کتابخانه دیواری لوکس</h3>
+                        <div class="product-price">
+                            <span class="current-price">6,800,000 تومان</span>
+                            <span class="old-price">8,000,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=400&h=400&fit=crop" alt="کتابخانه کلاسیک">
+                            <span class="discount-badge">10%</span>
+                        </div>
+                        <h3 class="product-name">کتابخانه کلاسیک چوب راش</h3>
+                        <div class="product-price">
+                            <span class="current-price">7,200,000 تومان</span>
+                            <span class="old-price">8,000,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1595428773601-92f5eb40c65d?w=400&h=400&fit=crop" alt="کتابخانه مدولار">
+                            <span class="discount-badge">18%</span>
+                        </div>
+                        <h3 class="product-name">کتابخانه مدولار قابل تغییر</h3>
+                        <div class="product-price">
+                            <span class="current-price">5,330,000 تومان</span>
+                            <span class="old-price">6,500,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?w=400&h=400&fit=crop" alt="کتابخانه ایستاده">
+                            <span class="discount-badge">8%</span>
+                        </div>
+                        <h3 class="product-name">کتابخانه ایستاده مدل A5</h3>
+                        <div class="product-price">
+                            <span class="current-price">3,680,000 تومان</span>
+                            <span class="old-price">4,000,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=400&h=400&fit=crop" alt="کتابخانه کوچک">
+                            <span class="discount-badge">20%</span>
+                        </div>
+                        <h3 class="product-name">کتابخانه کوچک مینیمال</h3>
+                        <div class="product-price">
+                            <span class="current-price">2,400,000 تومان</span>
+                            <span class="old-price">3,000,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1551298370-9d3d53740c72?w=400&h=400&fit=crop" alt="کتابخانه چند منظوره">
+                            <span class="discount-badge">14%</span>
+                        </div>
+                        <h3 class="product-name">کتابخانه چند منظوره</h3>
+                        <div class="product-price">
+                            <span class="current-price">4,300,000 تومان</span>
+                            <span class="old-price">5,000,000 تومان</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?w=400&h=400&fit=crop" alt="کتابخانه گوشه ای">
+                            <span class="discount-badge">16%</span>
+                        </div>
+                        <h3 class="product-name">کتابخانه گوشه‌ای فضا-ساز</h3>
+                        <div class="product-price">
+                            <span class="current-price">3,360,000 تومان</span>
+                            <span class="old-price">4,000,000 تومان</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Top Contact Bar -->
+        <div class="footer-top-bar">
+            <div class="container">
+                <div class="footer-contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@khaneyeshoma.ir">info@khaneyeshoma.ir</a>
+                    </div>
+                    <div class="contact-separator">|</div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:02144432685">021-44432685</a>
+                    </div>
+                </div>
+                <div class="footer-working-hours">
+                    <p>قیمت های درج شده در مقابل محصولات بروز میباشد و همچنین ارسال به سراسر کشور توسط شرکتهای باربری و پستی</p>
+                    <p>انجام میگیرد.(ساعات کاری ما شنبه تا چهارشنبه از ساعت <strong>9 الی 17</strong> و روز پنجشنبه از ساعت <strong>9 الی 12:30</strong> میباشد)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Footer Content -->
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Column 1: اطلاعات -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">اطلاعات</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> قوانین مربوط به لغو، برگشت و ارسال کالا</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> حریم خصوصی</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> شرایط استفاده</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> درباره ما</a></li>
+                            <li><a href="contact.html"><i class="fas fa-angle-left"></i> تماس با ما</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> نقشه سایت</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: خدمات مشتری -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">خدمات مشتری</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> جستجو</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> اخبار</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> وبلاگ</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> کالاهای جدید</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: حساب کاربری شما -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">حساب کاربری شما</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> حساب کاربری من</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> سفارشات</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> آدرس ها</a></li>
+                            <li><a href="cart.html"><i class="fas fa-angle-left"></i> سبد خرید</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> لیست مورد علاقه</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: ما را دنبال کنید -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">ما را دنبال کنید</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link" title="اینستاگرام">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link" title="تلگرام">
+                                <i class="fab fa-telegram"></i>
+                            </a>
+                            <a href="#" class="social-link" title="واتساپ">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="#" class="social-link" title="یوتیوب">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                        
+                        <h4 class="newsletter-title">خبرنامه</h4>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="...ایمیل خود را وارد کنید" class="newsletter-input">
+                            <button type="submit" class="newsletter-btn">اشتراک</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Footer Description -->
+                <div class="footer-description">
+                    <h3>خرید اینترنتی وسایل تزیینی ارزان در فروشگاه اینترنتی خانه شما</h3>
+                    <p>
+                        فروشگاه اینترنتی خانه شما با در نظر گرفتن سلیقه و نیاز شما در خرید لوازم دکوری مثل، همیشه در تلاش است که با کیفیت‌ترین و متنوع‌ترین محصولات جهت خرید اینترنتی وسایل تزیینی ارزان و باکیفیت را به شما عزیزان ارائه دهد، از این رو یکی از اصلی‌ترین هدف های ما، حذف واسطه و کنترل قیمت با حفظ بالاترین کیفیت برای شما خریداران محترم می‌باشد.
+                    </p>
+                    <p>
+                        شما می‌توانید انواع لوازم دکوراسیون منزل اعم از آباژور و لوستر، تابلو دیواری، ساعت، میز تلویزیون، ظروف پخت و پز و یا میز و صندلی این و صدها وسایل دیگر خانه خود را با بهترین کیفیت و ارزان‌ترین قیمت از سایت خانه شما خریداری کنید و آن را درب منزل خود با خیال راحت از نظر عملکرد و کیفیت محصول دریافت نمایید، فروشگاه خانه شما با اخذ <strong>نماد اعتماد الکترونیک ستاره دار</strong> شرایط را برای یک خرید اینترنتی همراه با آرامش هرچه بیشتر را برای شما همراهان فراهم نموده است.
+                    </p>
+                    <p>
+                        ما همواره سعی بر آن داریم تا کالای با کیفیت را در کنار قیمت مناسب، در اختیار شما همراهان گرانقدر قرار دهیم تا یک تجربه شیرین از خرید وسایل دکوراسیون منزل و تجربه نمایید. ارسال تمام محصولات به سراسر کشور امکان پذیر بوده و محدودیتی برای ارسال کالا به دل کشور وجود ندارد.
+                    </p>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="footer-badges">
+                    <div class="badge-item">
+                        <img src="logo-enamad_548.png" alt="نماد اعتماد الکترونیک">
+                    </div>
+                    <div class="badge-item">
+                        <img src="samandehi.jpg" alt="ساماندهی">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 فروشگاه اینترنتی خانه شما. همه حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

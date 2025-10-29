@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لیست مورد علاقه - خانه‌ما</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .wishlist-section {
+            padding: 50px 0;
+            min-height: 70vh;
+            background: #f5f5f5;
+        }
+        
+        .wishlist-header {
+            background: linear-gradient(135deg, #e91e63, #c2185b);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .wishlist-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .wishlist-count {
+            background: rgba(255,255,255,0.2);
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 16px;
+        }
+        
+        .wishlist-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .wishlist-content {
+            display: grid;
+            gap: 20px;
+        }
+        
+        .wishlist-item {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: auto 1fr auto auto auto;
+            gap: 20px;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+        }
+        
+        .wishlist-item:hover {
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transform: translateY(-2px);
+        }
+        
+        .wishlist-item-checkbox {
+            display: flex;
+            align-items: center;
+        }
+        
+        .wishlist-item-checkbox input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+        
+        .wishlist-item-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 2px solid #f0f0f0;
+        }
+        
+        .wishlist-item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .wishlist-item-details {
+            flex: 1;
+        }
+        
+        .wishlist-item-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .wishlist-item-price {
+            font-size: 20px;
+            font-weight: 700;
+            color: #e91e63;
+            margin-bottom: 10px;
+        }
+        
+        .wishlist-item-status {
+            font-size: 14px;
+            color: #4CAF50;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .wishlist-item-quantity {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .quantity-label {
+            font-size: 13px;
+            color: #666;
+            font-weight: 600;
+        }
+        
+        .quantity-value {
+            font-size: 18px;
+            font-weight: 700;
+            color: #333;
+        }
+        
+        .wishlist-item-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .add-to-cart-btn {
+            background: linear-gradient(135deg, #4CAF50, #45a049);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+            white-space: nowrap;
+        }
+        
+        .add-to-cart-btn:hover {
+            background: linear-gradient(135deg, #45a049, #3d8b40);
+            transform: scale(1.05);
+        }
+        
+        .wishlist-remove-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: #f44336;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .wishlist-remove-btn:hover {
+            background: #d32f2f;
+            transform: scale(1.1);
+        }
+        
+        .empty-wishlist {
+            background: white;
+            border-radius: 15px;
+            padding: 60px 40px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .empty-wishlist i {
+            font-size: 80px;
+            color: #e0e0e0;
+            margin-bottom: 20px;
+        }
+        
+        .empty-wishlist h3 {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .empty-wishlist p {
+            font-size: 16px;
+            color: #999;
+            margin-bottom: 30px;
+        }
+        
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, #4CAF50, #45a049);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.3);
+        }
+        
+        .wishlist-actions-bar {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .select-all-section {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .select-all-section label {
+            cursor: pointer;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .bulk-actions {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .bulk-delete-btn {
+            background: #f44336;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .bulk-delete-btn:hover {
+            background: #d32f2f;
+        }
+        
+        .bulk-add-to-cart-btn {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .bulk-add-to-cart-btn:hover {
+            background: #45a049;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .wishlist-item {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .wishlist-item-image {
+                margin: 0 auto;
+            }
+            
+            .wishlist-item-actions {
+                width: 100%;
+            }
+            
+            .add-to-cart-btn {
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .wishlist-header {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            
+            .wishlist-actions-bar {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .bulk-actions {
+                width: 100%;
+                flex-direction: column;
+            }
+            
+            .bulk-actions button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Icons Left -->
+                <div class="header-icons">
+                    <a href="cart.html" class="icon-item">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge">0</span>
+                    </a>
+                    <a href="wishlist.html" class="icon-item">
+                        <i class="fas fa-heart"></i>
+                        <span class="wishlist-badge">0</span>
+                    </a>
+                    <div class="icon-item user-menu">
+                        <i class="fas fa-user"></i>
+                        <span>حساب کاربری</span>
+                        <i class="fas fa-chevron-down"></i>
+                        <div class="user-dropdown">
+                            <a href="login.html" class="dropdown-item">
+                                <i class="fas fa-sign-in-alt"></i>
+                                ورود / ثبت نام
+                            </a>
+                            <a href="dashboard.html" class="dropdown-item">
+                                <i class="fas fa-user-circle"></i>
+                                حساب کاربری من
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-bar">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <input type="text" placeholder="جستجوی کالا : نام،گروه،کد،دستفارش...">
+                </div>
+
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="greenhouse-5050163.png" alt="لوگو خانه‌ما">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-bars"></i>
+                        دسته بندی‌ها
+                        <i class="fas fa-chevron-down dropdown-icon"></i>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        صفحه اصلی
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fas fa-user-circle"></i>
+                        حساب کاربری من
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <i class="fas fa-blog"></i>
+                        وبلاگ
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">
+                        <i class="fas fa-phone"></i>
+                        تماس با ما
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Wishlist Section -->
+    <section class="wishlist-section">
+        <div class="wishlist-container">
+            <!-- Wishlist Header -->
+            <div class="wishlist-header">
+                <h1>
+                    <i class="fas fa-heart"></i>
+                    لیست مورد علاقه
+                </h1>
+                <div class="wishlist-count">
+                    <span id="wishlistItemCount">0</span> محصول
+                </div>
+            </div>
+
+            <!-- Actions Bar -->
+            <div class="wishlist-actions-bar" id="actionsBar" style="display: none;">
+                <div class="select-all-section">
+                    <input type="checkbox" id="selectAll">
+                    <label for="selectAll">انتخاب همه</label>
+                </div>
+                <div class="bulk-actions">
+                    <button class="bulk-add-to-cart-btn" id="bulkAddToCart">
+                        <i class="fas fa-cart-plus"></i>
+                        افزودن به سبد خرید
+                    </button>
+                    <button class="bulk-delete-btn" id="bulkDelete">
+                        <i class="fas fa-trash"></i>
+                        حذف انتخاب شده‌ها
+                    </button>
+                </div>
+            </div>
+
+            <!-- Wishlist Items -->
+            <div class="wishlist-content" id="wishlistContent">
+                <!-- Items will be dynamically loaded here -->
+            </div>
+
+            <!-- Empty Wishlist Message -->
+            <div class="empty-wishlist" id="emptyWishlist" style="display: none;">
+                <i class="fas fa-heart-broken"></i>
+                <h3>لیست علاقه‌مندی‌های شما خالی است!</h3>
+                <p>محصولات مورد علاقه خود را به لیست اضافه کنید</p>
+                <a href="index.html" class="btn-primary">
+                    <i class="fas fa-home"></i>
+                    بازگشت به صفحه اصلی
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script>
+        // Load and display wishlist items
+        function loadWishlist() {
+            const wishlist = JSON.parse(localStorage.getItem('wishlist')) || [];
+            const wishlistContent = document.getElementById('wishlistContent');
+            const emptyWishlist = document.getElementById('emptyWishlist');
+            const actionsBar = document.getElementById('actionsBar');
+            const itemCount = document.getElementById('wishlistItemCount');
+
+            // Update count
+            itemCount.textContent = wishlist.length;
+
+            if (wishlist.length === 0) {
+                wishlistContent.style.display = 'none';
+                emptyWishlist.style.display = 'block';
+                actionsBar.style.display = 'none';
+            } else {
+                wishlistContent.style.display = 'grid';
+                emptyWishlist.style.display = 'none';
+                actionsBar.style.display = 'flex';
+
+                wishlistContent.innerHTML = wishlist.map(rawItem => {
+                    const item = typeof rawItem === 'string' ? JSON.parse(rawItem) : rawItem;
+                    const displayPrice = String(item.price).includes('تومان') ? item.price : `${item.price} تومان`;
+                    return `
+                    <div class="wishlist-item" data-id="${item.id}">
+                        <div class="wishlist-item-checkbox">
+                            <input type="checkbox" class="item-checkbox" data-id="${item.id}">
+                        </div>
+                        <div class="wishlist-item-image">
+                            <img src="${item.image}" alt="${item.name}">
+                        </div>
+                        <div class="wishlist-item-details">
+                            <div class="wishlist-item-title">${item.name}</div>
+                            <div class="wishlist-item-price">${displayPrice}</div>
+                            <div class="wishlist-item-status">
+                                <i class="fas fa-check-circle"></i>
+                                موجود در انبار
+                            </div>
+                        </div>
+                        <div class="wishlist-item-quantity">
+                            <div class="quantity-label">تعداد:</div>
+                            <div class="quantity-value">1</div>
+                        </div>
+                        <div class="wishlist-item-actions">
+                            <button class="add-to-cart-btn" data-id="${item.id}">
+                                <i class="fas fa-shopping-cart"></i>
+                                افزودن به سبد خرید
+                            </button>
+                            <button class="wishlist-remove-btn" data-id="${item.id}">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                    </div>`;
+                }).join('');
+
+                // Add event listeners
+                addEventListeners();
+            }
+        }
+
+        // Add event listeners
+        function addEventListeners() {
+            // Add to cart buttons
+            document.querySelectorAll('.add-to-cart-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const itemId = this.getAttribute('data-id');
+                    addWishlistItemToCart(itemId);
+                });
+            });
+
+            // Remove buttons
+            document.querySelectorAll('.wishlist-remove-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const itemId = this.getAttribute('data-id');
+                    removeFromWishlist(itemId);
+                });
+            });
+
+            // Select all checkbox
+            document.getElementById('selectAll').addEventListener('change', function() {
+                document.querySelectorAll('.item-checkbox').forEach(checkbox => {
+                    checkbox.checked = this.checked;
+                });
+            });
+
+            // Bulk add to cart
+            document.getElementById('bulkAddToCart').addEventListener('click', function() {
+                const selectedItems = Array.from(document.querySelectorAll('.item-checkbox:checked'))
+                    .map(cb => cb.getAttribute('data-id'));
+                
+                if (selectedItems.length === 0) {
+                    alert('لطفاً حداقل یک محصول را انتخاب کنید');
+                    return;
+                }
+
+                selectedItems.forEach(itemId => {
+                    addWishlistItemToCart(itemId);
+                });
+
+                showNotification(`${selectedItems.length} محصول به سبد خرید اضافه شد!`, 'success');
+            });
+
+            // Bulk delete
+            document.getElementById('bulkDelete').addEventListener('click', function() {
+                const selectedItems = Array.from(document.querySelectorAll('.item-checkbox:checked'))
+                    .map(cb => cb.getAttribute('data-id'));
+                
+                if (selectedItems.length === 0) {
+                    alert('لطفاً حداقل یک محصول را انتخاب کنید');
+                    return;
+                }
+
+                if (confirm(`آیا مطمئن هستید که می‌خواهید ${selectedItems.length} محصول را حذف کنید؟`)) {
+                    selectedItems.forEach(itemId => {
+                        removeFromWishlist(itemId, false);
+                    });
+                    loadWishlist();
+                    updateWishlistBadge();
+                    showNotification(`${selectedItems.length} محصول حذف شد`, 'success');
+                }
+            });
+        }
+
+        // Add wishlist item to cart
+        function addWishlistItemToCart(itemId) {
+            const wishlist = JSON.parse(localStorage.getItem('wishlist')) || [];
+            const item = wishlist.find(i => i.id === itemId);
+
+            if (item) {
+                // Add to cart using existing function
+                addProductToCart({
+                    id: item.id,
+                    name: item.name,
+                    price: item.price,
+                    image: item.image,
+                    oldPrice: item.oldPrice || '',
+                    discount: item.discount || '',
+                    quantity: 1
+                });
+
+                showNotification(`${item.name} به سبد خرید اضافه شد!`, 'success');
+            }
+        }
+
+        // Remove from wishlist
+        function removeFromWishlist(itemId, reload = true) {
+            let wishlist = JSON.parse(localStorage.getItem('wishlist')) || [];
+            wishlist = wishlist.filter(item => item.id !== itemId);
+            localStorage.setItem('wishlist', JSON.stringify(wishlist));
+
+            if (reload) {
+                loadWishlist();
+                updateWishlistBadge();
+                showNotification('محصول از لیست علاقه‌مندی‌ها حذف شد', 'success');
+            }
+        }
+
+        // Show notification
+        function showNotification(message, type = 'success') {
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 100px;
+                left: 50%;
+                transform: translateX(-50%);
+                background: ${type === 'success' ? 'linear-gradient(135deg, #4CAF50, #45a049)' : 'linear-gradient(135deg, #f44336, #d32f2f)'};
+                color: white;
+                padding: 20px 40px;
+                border-radius: 10px;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+                z-index: 10000;
+                font-weight: 600;
+                font-size: 16px;
+                animation: slideDown 0.3s ease-out;
+            `;
+            notification.innerHTML = `
+                <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'}"></i>
+                ${message}
+            `;
+            document.body.appendChild(notification);
+
+            setTimeout(() => {
+                notification.style.animation = 'fadeOut 0.3s ease-out';
+                setTimeout(() => {
+                    notification.remove();
+                }, 300);
+            }, 2500);
+        }
+
+        // Load wishlist on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            loadWishlist();
+            updateWishlistBadge();
+        });
+    </script>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Top Contact Bar -->
+        <div class="footer-top-bar">
+            <div class="container">
+                <div class="footer-contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@khaneyeshoma.ir">info@khaneyeshoma.ir</a>
+                    </div>
+                    <div class="contact-separator">|</div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:02144432685">021-44432685</a>
+                    </div>
+                </div>
+                <div class="footer-working-hours">
+                    <p>قیمت های درج شده در مقابل محصولات بروز میباشد و همچنین ارسال به سراسر کشور توسط شرکتهای باربری و پستی</p>
+                    <p>انجام میگیرد.(ساعات کاری ما شنبه تا چهارشنبه از ساعت <strong>9 الی 17</strong> و روز پنجشنبه از ساعت <strong>9 الی 12:30</strong> میباشد)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Footer Content -->
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Column 1: اطلاعات -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">اطلاعات</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> قوانین مربوط به لغو، برگشت و ارسال کالا</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> حریم خصوصی</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> شرایط استفاده</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> درباره ما</a></li>
+                            <li><a href="contact.html"><i class="fas fa-angle-left"></i> تماس با ما</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> نقشه سایت</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: خدمات مشتری -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">خدمات مشتری</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-angle-left"></i> جستجو</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> اخبار</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> وبلاگ</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> کالاهای جدید</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: حساب کاربری شما -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">حساب کاربری شما</h3>
+                        <ul class="footer-links">
+                            <li><a href="dashboard.html"><i class="fas fa-angle-left"></i> حساب کاربری من</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> سفارشات</a></li>
+                            <li><a href="#"><i class="fas fa-angle-left"></i> آدرس ها</a></li>
+                            <li><a href="cart.html"><i class="fas fa-angle-left"></i> سبد خرید</a></li>
+                            <li><a href="wishlist.html"><i class="fas fa-angle-left"></i> لیست مورد علاقه</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: ما را دنبال کنید -->
+                    <div class="footer-column">
+                        <h3 class="footer-title">ما را دنبال کنید</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link" title="اینستاگرام">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link" title="تلگرام">
+                                <i class="fab fa-telegram"></i>
+                            </a>
+                            <a href="#" class="social-link" title="واتساپ">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="#" class="social-link" title="یوتیوب">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                        
+                        <h4 class="newsletter-title">خبرنامه</h4>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="...ایمیل خود را وارد کنید" class="newsletter-input">
+                            <button type="submit" class="newsletter-btn">اشتراک</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Footer Description -->
+                <div class="footer-description">
+                    <h3>خرید اینترنتی وسایل تزیینی ارزان در فروشگاه اینترنتی خانه شما</h3>
+                    <p>
+                        فروشگاه اینترنتی خانه شما با در نظر گرفتن سلیقه و نیاز شما در خرید لوازم دکوری مثل، همیشه در تلاش است که با کیفیت‌ترین و متنوع‌ترین محصولات جهت خرید اینترنتی وسایل تزیینی ارزان و باکیفیت را به شما عزیزان ارائه دهد، از این رو یکی از اصلی‌ترین هدف های ما، حذف واسطه و کنترل قیمت با حفظ بالاترین کیفیت برای شما خریداران محترم می‌باشد.
+                    </p>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="footer-badges">
+                    <div class="badge-item">
+                        <img src="logo-enamad_548.png" alt="نماد اعتماد الکترونیک">
+                    </div>
+                    <div class="badge-item">
+                        <img src="samandehi.jpg" alt="ساماندهی">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 فروشگاه اینترنتی خانه شما. همه حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
