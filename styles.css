@@ -765,6 +765,7 @@ a.icon-item:hover {
     display: flex;
     gap: 20px;
     overflow-x: auto;
+    overflow-y: hidden; /* prevent vertical scrollbar in product sections */
     scroll-behavior: smooth;
     padding: 10px 5px 20px 5px;
     -webkit-overflow-scrolling: touch;
